@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="168" viewBox="0 0 1200 168" role="img" aria-label="Impact: 12+ production ETL/ELT pipelines on AWS &amp; Databricks; 25+ analytical tables modeled into one source of truth; 90%+ field-level accuracy on LLM document extraction; ~50% fewer ad-hoc requests after 8+ Power BI dashboards">
+<rect x="0.5" y="0.5" width="287.0" height="167" rx="14" fill="#151b23" stroke="#2b333d"/>
+<rect x="24.0" y="26" width="28" height="4" rx="2" fill="#2dd4bf"/>
+<text x="24.0" y="84" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="44" font-weight="700" fill="#e6edf3">12+</text>
+<text x="24.0" y="114" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#2dd4bf">production ETL/ELT</text>
+<text x="24.0" y="138" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" fill="#9198a1">pipelines on AWS &amp; Databricks</text>
+<rect x="304.5" y="0.5" width="287.0" height="167" rx="14" fill="#151b23" stroke="#2b333d"/>
+<rect x="328.0" y="26" width="28" height="4" rx="2" fill="#38bdf8"/>
+<text x="328.0" y="84" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="44" font-weight="700" fill="#e6edf3">25+</text>
+<text x="328.0" y="114" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#38bdf8">analytical tables</text>
+<text x="328.0" y="138" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" fill="#9198a1">modeled into one source of truth</text>
+<rect x="608.5" y="0.5" width="287.0" height="167" rx="14" fill="#151b23" stroke="#2b333d"/>
+<rect x="632.0" y="26" width="28" height="4" rx="2" fill="#a78bfa"/>
+<text x="632.0" y="84" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="44" font-weight="700" fill="#e6edf3">90%+</text>
+<text x="632.0" y="114" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#a78bfa">field-level accuracy</text>
+<text x="632.0" y="138" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" fill="#9198a1">on LLM document extraction</text>
+<rect x="912.5" y="0.5" width="287.0" height="167" rx="14" fill="#151b23" stroke="#2b333d"/>
+<rect x="936.0" y="26" width="28" height="4" rx="2" fill="#f59e0b"/>
+<text x="936.0" y="84" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="44" font-weight="700" fill="#e6edf3">~50%</text>
+<text x="936.0" y="114" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#f59e0b">fewer ad-hoc requests</text>
+<text x="936.0" y="138" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" fill="#9198a1">after 8+ Power BI dashboards</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Keval Rakholiya, Data Engineer  ·  AI Engineer  ·  BI Developer">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#3d444d"/></pattern>
+<clipPath id="clip"><rect x="0.5" y="0.5" width="1199" height="339" rx="16"/></clipPath>
+<style>
+.flow{stroke-dasharray:5 9;animation:flow 1.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-28}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.flow,.pulse{animation:none}}
+</style>
+</defs>
+<rect x="0.5" y="0.5" width="1199" height="339" rx="16" fill="#151b23" stroke="#2b333d"/>
+<g clip-path="url(#clip)">
+<rect x="640" y="0" width="560" height="340" fill="url(#grid)" opacity=".9"/>
+<rect x="0" y="0" width="1200" height="4" fill="url(#g1)"/>
+</g>
+<text x="64" y="98" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#2dd4bf" letter-spacing=".5">~/keval $ whoami</text>
+<text x="64" y="152" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="50" font-weight="700" fill="#e6edf3">Keval Rakholiya</text>
+<text x="64" y="190" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="url(#g1)">Data Engineer  ·  AI Engineer  ·  BI Developer</text>
+<text x="64" y="228" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="17" fill="#9198a1">I build the pipelines, warehouses and LLM workflows</text>
+<text x="64" y="253" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="17" fill="#9198a1">that turn messy, multi-source data into decisions.</text>
+<path transform="translate(64,286)" fill="none" stroke="#9198a1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M7 15s5-4.6 5-8.5A5 5 0 0 0 2 6.5C2 10.4 7 15 7 15z M7 8.4a1.9 1.9 0 1 0 0-3.8 1.9 1.9 0 0 0 0 3.8z"/>
+<text x="85" y="298" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" fill="#9198a1">Los Angeles, CA</text>
+<path transform="translate(222.8671875,286)" fill="none" stroke="#9198a1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M7 1.5l1.7 1.2 2.1-.1.7 2 1.7 1.2-.6 2 .6 2-1.7 1.2-.7 2-2.1-.1L7 14.1l-1.7-1.2-2.1.1-.7-2L.8 9.8l.6-2-.6-2 1.7-1.2.7-2 2.1.1z M4.9 7.8l1.5 1.5 2.9-3"/>
+<text x="243.8671875" y="298" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" fill="#9198a1">AWS Certified Data Engineer – Associate</text>
+<path transform="translate(553.2890625,286)" fill="none" stroke="#9198a1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M8.2 1.5 2.5 9h4.3l-1 5.5L11.5 7H7.2z"/>
+<text x="574.2890625" y="298" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" fill="#9198a1">3+ yrs in data</text>
+<path d="M756.0 92 C796.0 92 796.0 152 836.0 152" fill="none" stroke="#3d444d" stroke-width="2"/>
+<path class="flow" d="M756.0 92 C796.0 92 796.0 152 836.0 152" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+<path d="M756.0 152 C796.0 152 796.0 152 836.0 152" fill="none" stroke="#3d444d" stroke-width="2"/>
+<path class="flow" d="M756.0 152 C796.0 152 796.0 152 836.0 152" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+<path d="M756.0 212 C796.0 212 796.0 152 836.0 152" fill="none" stroke="#3d444d" stroke-width="2"/>
+<path class="flow" d="M756.0 212 C796.0 212 796.0 152 836.0 152" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+<path d="M964.0 152 C1004.0 152 954.0 92 994.0 92" fill="none" stroke="#3d444d" stroke-width="2"/>
+<path class="flow" d="M964.0 152 C1004.0 152 954.0 92 994.0 92" fill="none" stroke="#a78bfa" stroke-width="2"/>
+<path d="M964.0 152 C1004.0 152 954.0 152 994.0 152" fill="none" stroke="#3d444d" stroke-width="2"/>
+<path class="flow" d="M964.0 152 C1004.0 152 954.0 152 994.0 152" fill="none" stroke="#a78bfa" stroke-width="2"/>
+<path d="M964.0 152 C1004.0 152 954.0 212 994.0 212" fill="none" stroke="#3d444d" stroke-width="2"/>
+<path class="flow" d="M964.0 152 C1004.0 152 954.0 212 994.0 212" fill="none" stroke="#a78bfa" stroke-width="2"/>
+<rect x="644.0" y="74.0" width="112" height="36" rx="9" fill="#1c232c" stroke="#2dd4bf" stroke-opacity=".75"/><text x="700" y="97" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#e6edf3">CRM / ATS</text>
+<rect x="644.0" y="134.0" width="112" height="36" rx="9" fill="#1c232c" stroke="#2dd4bf" stroke-opacity=".75"/><text x="700" y="157" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#e6edf3">APIs</text>
+<rect x="644.0" y="194.0" width="112" height="36" rx="9" fill="#1c232c" stroke="#2dd4bf" stroke-opacity=".75"/><text x="700" y="217" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#e6edf3">Files · Docs</text>
+<rect x="994.0" y="74.0" width="112" height="36" rx="9" fill="#1c232c" stroke="#a78bfa" stroke-opacity=".75"/><text x="1050" y="97" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#e6edf3">BI Dashboards</text>
+<rect x="994.0" y="134.0" width="112" height="36" rx="9" fill="#1c232c" stroke="#a78bfa" stroke-opacity=".75"/><text x="1050" y="157" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#e6edf3">LLM Workflows</text>
+<rect x="994.0" y="194.0" width="112" height="36" rx="9" fill="#1c232c" stroke="#a78bfa" stroke-opacity=".75"/><text x="1050" y="217" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#e6edf3">ML Models</text>
+<rect x="836.0" y="88.0" width="128" height="128" rx="18" fill="#1c232c" stroke="url(#g1)" stroke-width="2"/>
+<g fill="none" stroke="#e6edf3" stroke-width="1.8"><ellipse cx="900" cy="118.0" rx="20" ry="7"/><path d="M880 118.0 v26 a20 7 0 0 0 40 0 v-26"/><path d="M880 131.0 a20 7 0 0 0 40 0"/></g>
+<text x="900" y="176.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Lakehouse</text>
+<text x="900" y="194.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11" fill="#9198a1">raw › clean › mart</text>
+<circle class="pulse" cx="950.0" cy="102.0" r="4" fill="#2dd4bf"/>
+<text x="900" y="268" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#9198a1">ingest → validate → model → serve</text>
+</svg>
