@@ -106,16 +106,16 @@ flowchart LR
 ### 🧠 [People Intelligence Engine](https://github.com/kevalrakholiya/People_Intelligence_Engine)
 End-to-end HR analytics platform on 1,470 employees: a Python data-prep pipeline feeds a **scikit-learn attrition model** served through a **Flask REST API**, powering a live web dashboard and a Tableau workbook with per-employee turnover risk.
 
-`Python` `scikit-learn` `Flask` `REST API` `Tableau`
+`Python` `scikit-learn` `Flask` `Docker` `pytest` `CI`
 <br>[**Live demo →**](https://people-intelligence-engine.onrender.com/)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🛒 [Predictive & Prescriptive Analytics Engine](https://github.com/kevalrakholiya/Predictive_and_Prescriptive_Analytics_Engine)
-Data warehouse and analytics solution on 100k+ Brazilian e-commerce orders: **Pentaho ETL** into a **PostgreSQL star schema**, then descriptive, predictive (satisfaction model) and prescriptive (delivery and warehouse optimization) analytics in **Power BI**.
+Data warehouse and analytics solution on 100k+ Brazilian e-commerce orders: **Pentaho ETL** into a **PostgreSQL star schema**, then descriptive, predictive (satisfaction model) and prescriptive (delivery and warehouse optimization) analytics in **Power BI**. 41 automated data-quality checks run against a real Postgres database in CI.
 
-`ETL` `PostgreSQL` `Data Warehousing` `Power BI` `ML`
+`ETL` `PostgreSQL` `Data Quality` `Power BI` `CI`
 
 </td>
 </tr>
@@ -123,17 +123,17 @@ Data warehouse and analytics solution on 100k+ Brazilian e-commerce orders: **Pe
 <td width="50%" valign="top">
 
 ### 📈 [Stock Price Forecasting](https://github.com/kevalrakholiya/Stock_Price_Forecasting)
-Hybrid time-series pipeline: an **LSTM** learns market trends and **ARIMA** is fit on its residuals to correct systematic error, giving better accuracy and stability than either model alone.
+Hybrid time-series forecaster: an **LSTM** learns market trends and **ARIMA** models its residuals, cutting the LSTM's walk-forward RMSE by **39–66%**, benchmarked honestly against naive and ARIMA baselines.
 
-`TensorFlow / Keras` `LSTM` `ARIMA` `Time Series`
+`TensorFlow / Keras` `LSTM` `ARIMA` `Backtesting` `CI`
 
 </td>
 <td width="50%" valign="top">
 
 ### 🚗 [Vehicle Sales ETL & BI Dashboard](https://github.com/kevalrakholiya/Automobile_Sales_Analysis)
-Python ETL pipeline that cleans, standardizes and validates raw vehicle sales transactions into an analysis-ready dataset feeding SQL and Power BI analysis of sales trends, pricing and brand share.
+Modular Python ETL that turns **558k raw vehicle sales** into a validated, analysis-ready dataset with automated data-quality gates, then serves KPI SQL on DuckDB and Power BI analysis of sales trends, pricing and brand share.
 
-`Python` `pandas` `ETL` `SQL Server` `Power BI`
+`Python` `pandas` `ETL` `DuckDB` `Data Quality` `Power BI`
 
 </td>
 </tr>
@@ -141,17 +141,17 @@ Python ETL pipeline that cleans, standardizes and validates raw vehicle sales tr
 <td width="50%" valign="top">
 
 ### 🌐 [Web Traffic Analysis](https://github.com/kevalrakholiya/Web_Traffic_Analysis)
-Raw session data modeled as a **star schema** (traffic fact with device, geography and source dimensions) behind a Power BI dashboard for session duration, bounce rate and channel performance.
+Raw session data modeled as a **star schema** (traffic fact with device, geography and source dimensions) behind a Power BI dashboard for session duration, bounce rate and channel performance. 21 report queries are tested against a DuckDB build.
 
-`SQL` `PostgreSQL` `Star Schema` `Power BI`
+`SQL` `DuckDB` `Star Schema` `Power BI` `CI`
 
 </td>
 <td width="50%" valign="top">
 
 ### 📉 [Customer Churn Data Mining](https://github.com/kevalrakholiya/Data-Mining_and_Machine_Learning_of_Customer_Churn_data)
-Churn classification following **CRISP-DM** end to end, using decision trees to surface the drivers of churn and score at-risk customers. Plus: [BikeStore sales BI](https://github.com/kevalrakholiya/SQL_Excel_Tableau_BikeStore) in SQL, Excel and Tableau.
+Reproducible **CRISP-DM** churn pipeline comparing a decision-tree baseline against logistic regression, random forest and gradient boosting (**0.94 CV ROC-AUC**), with leakage tests. Plus: [BikeStore sales BI](https://github.com/kevalrakholiya/SQL_Excel_Tableau_BikeStore), with SQL reconciled to the Excel/Tableau dashboard.
 
-`CRISP-DM` `Decision Trees` `Tableau`
+`CRISP-DM` `scikit-learn` `Gradient Boosting` `CI`
 
 </td>
 </tr>
