@@ -112,10 +112,10 @@ End-to-end HR analytics platform on 1,470 employees: a Python data-prep pipeline
 </td>
 <td width="50%" valign="top">
 
-### 🛒 [Predictive & Prescriptive Analytics Engine](https://github.com/kevalrakholiya/Predictive_and_Prescriptive_Analytics_Engine)
-Data warehouse and analytics solution on 100k+ Brazilian e-commerce orders: **Pentaho ETL** into a **PostgreSQL star schema**, then descriptive, predictive (satisfaction model) and prescriptive (delivery and warehouse optimization) analytics in **Power BI**. 41 automated data-quality checks run against a real Postgres database in CI.
+### 🚲 [BikeStore Sales BI](https://github.com/kevalrakholiya/SQL_Excel_Tableau_BikeStore)
+SQL Server sales database rebuilt as a tested **DuckDB** model whose queries reconcile with the Excel and **Tableau** dashboard **to the cent** ($8.58M revenue across 4,722 order lines), with data-quality checks in CI.
 
-`ETL` `PostgreSQL` `Data Quality` `Power BI` `CI`
+`SQL` `DuckDB` `Tableau` `Excel` `Data Quality` `CI`
 
 </td>
 </tr>
@@ -131,7 +131,7 @@ Hybrid time-series forecaster: an **LSTM** learns market trends and **ARIMA** mo
 <td width="50%" valign="top">
 
 ### 🚗 [Vehicle Sales ETL & BI Dashboard](https://github.com/kevalrakholiya/Automobile_Sales_Analysis)
-Modular Python ETL that turns **558k raw vehicle sales** into a validated, analysis-ready dataset with automated data-quality gates, then serves KPI SQL on DuckDB and Power BI analysis of sales trends, pricing and brand share.
+Turned an open-source vehicle-sales EDA notebook ([credited](https://github.com/kevalrakholiya/Automobile_Sales_Analysis#credits-and-authorship)) into a modular, tested ETL package that validates **558k raw sales records** with automated data-quality gates and serves KPI SQL on DuckDB.
 
 `Python` `pandas` `ETL` `DuckDB` `Data Quality` `Power BI`
 
@@ -149,7 +149,7 @@ Raw session data modeled as a **star schema** (traffic fact with device, geograp
 <td width="50%" valign="top">
 
 ### 📉 [Customer Churn Data Mining](https://github.com/kevalrakholiya/Data-Mining_and_Machine_Learning_of_Customer_Churn_data)
-Reproducible **CRISP-DM** churn pipeline comparing a decision-tree baseline against logistic regression, random forest and gradient boosting (**0.94 CV ROC-AUC**), with leakage tests. Plus: [BikeStore sales BI](https://github.com/kevalrakholiya/SQL_Excel_Tableau_BikeStore), with SQL reconciled to the Excel/Tableau dashboard.
+Reproducible **CRISP-DM** churn pipeline comparing a decision-tree baseline against logistic regression, random forest and gradient boosting (**0.94 CV ROC-AUC**), with leakage tests.
 
 `CRISP-DM` `scikit-learn` `Gradient Boosting` `CI`
 
